@@ -67,7 +67,7 @@ Step 1: Clone the Repository
 
 Open the terminal and execute:
 
-bash
+
 git clone https://github.com/mayank-sharma-sahana/Springboot-studentmanagment.git
 
 Step 2: Open the Project
@@ -82,20 +82,17 @@ Step 4: Build the Application
 
 Run the following command:
 
-bash
 mvn clean install
 
 
 Alternatively, on Windows, use the Maven Wrapper:
 
-bash
 mvnw.cmd clean install
 
 Step 5: Run the Application
 
 Execute the following command:
 
-bash
 mvn spring-boot:run
 
 

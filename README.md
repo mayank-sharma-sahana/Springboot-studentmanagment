@@ -75,9 +75,9 @@ Follow these steps to run the project locally.
 
 ### Step 1: Clone the Repository
 
-```bash
-git clone https://github.com/ashwanichaturvedi62/Student-Management-System.git
-```
+
+git clone https://github.com/mayank-sharma-sahana/Springboot-studentmanagment.git
+
 
 ### Step 2: Open the Project
 
@@ -87,9 +87,9 @@ Open the downloaded project folder in Visual Studio Code.
 
 On Windows, execute:
 
-```bash
+
 .\mvnw.cmd clean package
-```
+
 
 ### Step 4: Run the Application
 
